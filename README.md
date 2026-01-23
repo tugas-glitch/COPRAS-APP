@@ -86,6 +86,10 @@ copras-app/
 
 │   └── 7_Export.py
 
+│
+
+├── requirements.txt
+
 └── README.md
 
 ---
