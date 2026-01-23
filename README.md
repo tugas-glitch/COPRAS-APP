@@ -1,57 +1,54 @@
-<img width="1366" height="641" alt="TAMPILAN DARK" src="https://github.com/user-attachments/assets/0beb2dac-0b96-4533-aa14-c236b31c9c6a" />
+<img width="1366" height="641" alt="TAMPILAN DARK" src="https://github.com/user-attachments/assets/98d7590f-d707-47d6-8fed-5d106c8c77bd" />
 
-# 📊 SPK COPRAS — Sistem Pendukung Keputusan Pemilihan Vendor
+# SPK COPRAS — Sistem Pendukung Keputusan Pemilihan Vendor
 
-Aplikasi **Sistem Pendukung Keputusan (SPK)** berbasis **Python & Streamlit** yang mengimplementasikan metode **COPRAS (Complex Proportional Assessment)** untuk membantu menentukan **vendor terbaik** berdasarkan beberapa kriteria dan bobot kepentingan.
+Aplikasi Sistem Pendukung Keputusan (SPK) berbasis Python dan Streamlit yang mengimplementasikan metode COPRAS (Complex Proportional Assessment) untuk menentukan vendor terbaik berdasarkan beberapa kriteria dan bobot kepentingan.
 
-Aplikasi ini dirancang **tanpa database**, mudah dijalankan, dan cocok untuk **studi kasus akademik**, **demo**, maupun **laporan tugas akhir**.
-
----
-
-## ✨ Fitur Utama
-
-- ✅ Input data vendor **manual**
-
-- ✅ Import data dari **file Excel (format bebas)**
-
-- ✅ Download **contoh format Excel**
-
-- ✅ Bobot kriteria **bebas & auto-normalisasi**
-
-- ✅ Perhitungan COPRAS otomatis
-
-- ✅ Hasil **ranking vendor**
-
-- ✅ Detail proses perhitungan
-
-- ✅ Sensitivity Analysis (analisis sensitivitas bobot)
-
-- ✅ Summary hasil keputusan
-
-- ✅ **Export laporan PDF informatif**
-
-- ✅ Tombol **reset aplikasi**
-
-- ✅ Halaman **Tentang COPRAS** (bebas diakses kapan saja)
+Aplikasi ini dibuat tanpa database dan cocok digunakan untuk studi kasus akademik, tugas kuliah, dan demonstrasi metode SPK.
 
 ---
 
-## 🧠 Kriteria yang Digunakan
+## Fitur Aplikasi
 
-| Kriteria   | Tipe     | Keterangan                          |
+- Input data vendor secara manual
 
-|-----------|----------|-------------------------------------|
-| Biaya     | Cost     | Semakin kecil semakin baik           |
+- Import data vendor dari file Excel (format fleksibel)
 
-| Waktu     | Cost     | Semakin cepat semakin baik           |
+- Download contoh format Excel
 
-| Kualitas  | Benefit  | Semakin besar semakin baik           |
+- Bobot kriteria bebas dengan auto-normalisasi
 
-| Reputasi  | Benefit  | Semakin besar semakin baik           |
+- Perhitungan metode COPRAS otomatis
+
+- Hasil ranking vendor
+
+- Detail proses perhitungan
+
+- Sensitivity Analysis
+
+- Ringkasan hasil keputusan
+
+- Export laporan PDF
+
+- Tombol reset aplikasi
+
+- Halaman informasi tentang metode COPRAS
 
 ---
 
-## 🛠️ Teknologi yang Digunakan
+## Kriteria Penilaian
+
+Biaya      : Cost (semakin kecil semakin baik)  
+
+Waktu      : Cost (semakin kecil semakin baik)  
+
+Kualitas   : Benefit (semakin besar semakin baik)  
+
+Reputasi   : Benefit (semakin besar semakin baik)
+
+---
+
+## Teknologi yang Digunakan
 
 - Python 3.11+
 
@@ -59,111 +56,101 @@ Aplikasi ini dirancang **tanpa database**, mudah dijalankan, dan cocok untuk **s
 
 - Pandas
 
-- ReportLab (export PDF)
+- OpenPyXL
 
-- OpenPyXL (Excel)
+- ReportLab
 
 ---
 
-## 📁 Struktur Folder
+## Struktur Folder
 
 copras-app/
 
 │
 
-├── app.py # Home / Landing Page
+├── app.py
 
 ├── pages/
 
-│ ├── 1_Input_Data.py # Input data & bobot
+│   ├── 1_Input_Data.py
 
-│ ├── 2_Hasil_Ranking.py # Ranking vendor
+│   ├── 2_Hasil_Ranking.py
 
-│ ├── 3_Detail_Proses.py # Detail perhitungan
+│   ├── 3_Detail_Proses.py
 
-│ ├── 4_Tentang_COPRAS.py # Penjelasan metode COPRAS
+│   ├── 4_Tentang_COPRAS.py
 
-│ ├── 5_Sensitivity_Analysis.py
+│   ├── 5_Sensitivity_Analysis.py
 
-│ ├── 6_Summary.py # Ringkasan hasil
+│   ├── 6_Summary.py
 
-│ └── 7_Export.py # Export PDF & reset
+│   └── 7_Export.py
 
 └── README.md
 
 ---
 
-## ▶️ Cara Menjalankan Aplikasi
+## Cara Menjalankan Aplikasi
 
-### 1️⃣ Clone Repository
+1. Clone repository
+   git clone https://github.com/
 
-```bash
+2. Masuk ke folder project
+   cd spk-copras-streamlit
 
-git clone https://github.com/USERNAME/spk-copras-streamlit.git
+3. Install dependency
+   pip install -r requirements.txt
 
-cd spk-copras-streamlit
+4. Jalankan aplikasi
+   streamlit run app.py
 
-### 2️⃣ Install Dependency
-
-```bash
-
-pip install -r requirements.txt
-
-### 3️⃣ Jalankan Aplikasi
-
-```bash
-
-streamlit run app.py
-
-  Aplikasi akan terbuka di browser:
-
-  http://localhost:8501
+Aplikasi akan berjalan di browser pada alamat:
+http://localhost:8501
 
 ---
 
-## 📄 Contoh Format Excel
+## Format Excel
 
-Aplikasi menyediakan tombol Download Contoh Excel langsung dari halaman Input Data.
-Kolom Excel tidak harus urut dan nama kolom fleksibel (akan dideteksi otomatis).
+Aplikasi mendukung format Excel fleksibel.
 
-Contoh kolom:
+Kolom yang diperlukan:
 
-Nama Vendor | Biaya | Kualitas | Waktu | Reputasi | Kompleksitas
+Nama Vendor  
 
----
+Biaya  
 
-## 📤 Export Laporan
+Kualitas  
 
-Aplikasi dapat menghasilkan laporan PDF otomatis yang berisi:
+Waktu  
 
-Judul laporan
+Reputasi  
 
-Deskripsi metode COPRAS
+Kompleksitas  
 
-Bobot kriteria
-
-Tabel ranking vendor
-
-Kesimpulan vendor terbaik
-
-File PDF siap digunakan
+Urutan kolom bebas, nama kolom akan dikenali otomatis.
 
 ---
 
-## 📌 Catatan
+## Export Laporan
 
-Aplikasi tidak menggunakan database
+Aplikasi dapat menghasilkan laporan PDF yang berisi:
 
-Semua data disimpan sementara di session
+- Penjelasan metode COPRAS
 
-Cocok untuk demo & pengujian metode
+- Bobot kriteria
+
+- Tabel ranking vendor
+
+- Kesimpulan vendor terbaik
 
 ---
 
-## 👨‍💻 Author
+## Tujuan Pengembangan
 
-Dikembangkan sebagai proyek Sistem Pendukung Keputusan (SPK)
-dengan metode COPRAS (Complex Proportional Assessment).
+Aplikasi ini dikembangkan sebagai media pembelajaran dan implementasi metode COPRAS dalam Sistem Pendukung Keputusan untuk pemilihan vendor.
 
-DESMALA
+---
 
+## Lisensi
+
+Proyek ini bersifat open source dan dapat digunakan untuk keperluan akademik.
